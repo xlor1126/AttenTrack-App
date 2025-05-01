@@ -35,6 +35,7 @@ const ForgotPassword = ({closeDialog, type, id, otpToken}) => {
             ...(type === 'student'
               ? { rollNumber: id }
               : { email: id }),
+            verify: false,
           })
       });
 
